@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Personal website framework with bilingual sections for intro, internship CV, news commentary, data analysis projects, and competitions."
+    >
+    <title data-i18n="meta.title">Personal Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="common.skip">Skip to content</a>
+
+    <header class="site-header">
+      <a class="brand" href="#intro" aria-label="Home">
+        <span class="brand-mark">P</span>
+        <span>
+          <strong data-i18n="brand.name">Your Name</strong>
+          <small data-i18n="brand.tagline">Research · Data · Commentary</small>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#intro" data-i18n="nav.intro">Intro</a>
+        <a href="#internship" data-i18n="nav.internship">Intern CV</a>
+        <a href="#commentary" data-i18n="nav.commentary">Commentary</a>
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#competition" data-i18n="nav.competition">Competition</a>
+      </nav>
+
+      <div class="language-switcher" aria-label="Language switcher">
+        <button class="lang-button is-active" type="button" data-lang-switch="en" aria-pressed="true">EN</button>
+        <button class="lang-button" type="button" data-lang-switch="zh" aria-pressed="false">中文</button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero block" id="intro" aria-labelledby="intro-title">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="intro.eyebrow">Personal Introduction</p>
+          <h1 id="intro-title" data-i18n="intro.title">Your Name</h1>
+          <p class="hero-lede" data-i18n="intro.lede">
+            A concise personal introduction will live here: academic direction, professional interests, and the through-line connecting internships, commentary, data work, and competitions.
+          </p>
+          <div class="hero-actions" aria-label="Primary links">
+            <a class="button primary" href="#internship" data-i18n="intro.primaryCta">View CV Blocks</a>
+            <a class="button secondary" href="mailto:your.email@example.com" data-i18n="intro.secondaryCta">Contact</a>
+          </div>
+          <dl class="profile-facts" aria-label="Profile facts">
+            <div>
+              <dt data-i18n="intro.fact1Label">Focus</dt>
+              <dd data-i18n="intro.fact1Value">Data analysis, market research, public affairs</dd>
+            </div>
+            <div>
+              <dt data-i18n="intro.fact2Label">Location</dt>
+              <dd data-i18n="intro.fact2Value">City / University</dd>
+            </div>
+            <div>
+              <dt data-i18n="intro.fact3Label">Availability</dt>
+              <dd data-i18n="intro.fact3Value">Internship / research opportunities</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual" aria-label="Portfolio overview visual">
+          <div class="visual-card portrait-card">
+            <div class="portrait-placeholder">
+              <span data-i18n="intro.photoInitials">YN</span>
+            </div>
+            <div>
+              <strong data-i18n="intro.visualName">Your Name</strong>
+              <p data-i18n="intro.visualRole">Candidate profile placeholder</p>
+            </div>
+          </div>
+          <div class="signal-board">
+            <div class="signal-row">
+              <span data-i18n="intro.signal1">Internship</span>
+              <b></b>
+            </div>
+            <div class="signal-row">
+              <span data-i18n="intro.signal2">News notes</span>
+              <b></b>
+            </div>
+            <div class="signal-row">
+              <span data-i18n="intro.signal3">Analysis</span>
+              <b></b>
+            </div>
+            <div class="signal-row">
+              <span data-i18n="intro.signal4">Competition</span>
+              <b></b>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="block" id="internship" aria-labelledby="internship-title">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="internship.eyebrow">Detailed Internship CV</p>
+          <h2 id="internship-title" data-i18n="internship.title">Internship Experience</h2>
+          <p data-i18n="internship.description">
+            Use this block for a detailed timeline of past internships, responsibilities, tools, achievements, and evidence links.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-date" data-i18n="internship.item1Date">YYYY.MM - YYYY.MM</div>
+            <div class="timeline-content">
+              <p class="role-label" data-i18n="internship.item1Type">Internship 01</p>
+              <h3 data-i18n="internship.item1Title">Company / Organization · Role Title</h3>
+              <p data-i18n="internship.item1Body">
+                Add detailed context: team, business problem, research methods, daily work, measurable outcomes, and tools used.
+              </p>
+              <ul class="tag-list" aria-label="Skills">
+                <li data-i18n="internship.item1Tag1">Research</li>
+                <li data-i18n="internship.item1Tag2">Excel / SQL</li>
+                <li data-i18n="internship.item1Tag3">Reporting</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-date" data-i18n="internship.item2Date">YYYY.MM - YYYY.MM</div>
+            <div class="timeline-content">
+              <p class="role-label" data-i18n="internship.item2Type">Internship 02</p>
+              <h3 data-i18n="internship.item2Title">Company / Organization · Role Title</h3>
+              <p data-i18n="internship.item2Body">
+                Reserve this area for project details, stakeholder collaboration, deliverables, and quantified impact.
+              </p>
+              <ul class="tag-list" aria-label="Skills">
+                <li data-i18n="internship.item2Tag1">Market analysis</li>
+                <li data-i18n="internship.item2Tag2">Presentation</li>
+                <li data-i18n="internship.item2Tag3">Communication</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="block commentary-block" id="commentary" aria-labelledby="commentary-title">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="commentary.eyebrow">Current Affairs Commentary</p>
+          <h2 id="commentary-title" data-i18n="commentary.title">News Commentary</h2>
+          <p data-i18n="commentary.description">
+            A curated space for your perspective on current affairs, policy, business, technology, culture, and global events.
+          </p>
+        </div>
+
+        <div class="commentary-grid">
+          <article class="comment-card featured">
+            <p class="card-kicker" data-i18n="commentary.card1Kicker">Featured note</p>
+            <h3 data-i18n="commentary.card1Title">Headline or issue to analyze</h3>
+            <p data-i18n="commentary.card1Body">
+              Summarize the event, explain why it matters, and add your argument or question. Link sources later.
+            </p>
+            <a href="#" aria-disabled="true" data-i18n="commentary.readMore">Draft placeholder</a>
+          </article>
+          <article class="comment-card">
+            <p class="card-kicker" data-i18n="commentary.card2Kicker">Economy</p>
+            <h3 data-i18n="commentary.card2Title">Short commentary slot</h3>
+            <p data-i18n="commentary.card2Body">A compact card for a shorter opinion, reading note, or source digest.</p>
+          </article>
+          <article class="comment-card">
+            <p class="card-kicker" data-i18n="commentary.card3Kicker">Technology</p>
+            <h3 data-i18n="commentary.card3Title">Short commentary slot</h3>
+            <p data-i18n="commentary.card3Body">Use tags, dates, and links once the real articles are ready.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="block" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="projects.eyebrow">Past Project Data Analysis</p>
+          <h2 id="projects-title" data-i18n="projects.title">Data Analysis Projects</h2>
+          <p data-i18n="projects.description">
+            Showcase project questions, datasets, methods, dashboards, conclusions, and links to notebooks or reports.
+          </p>
+        </div>
+
+        <div class="project-layout">
+          <article class="project-card">
+            <div class="project-meta">
+              <span data-i18n="projects.item1Type">Project 01</span>
+              <span data-i18n="projects.item1Year">Year</span>
+            </div>
+            <h3 data-i18n="projects.item1Title">Data analysis project title</h3>
+            <p data-i18n="projects.item1Body">
+              Placeholder for research question, data source, analysis method, key chart, and conclusion.
+            </p>
+            <div class="mini-chart" aria-label="Sample chart">
+              <i style="height: 42%"></i>
+              <i style="height: 64%"></i>
+              <i style="height: 38%"></i>
+              <i style="height: 78%"></i>
+              <i style="height: 55%"></i>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-meta">
+              <span data-i18n="projects.item2Type">Project 02</span>
+              <span data-i18n="projects.item2Year">Year</span>
+            </div>
+            <h3 data-i18n="projects.item2Title">Dashboard / report title</h3>
+            <p data-i18n="projects.item2Body">
+              Add dataset scope, tools used, model or statistical approach, and project artifact links.
+            </p>
+            <div class="metric-strip">
+              <div>
+                <strong>00</strong>
+                <span data-i18n="projects.metric1">Datasets</span>
+              </div>
+              <div>
+                <strong>00</strong>
+                <span data-i18n="projects.metric2">Charts</span>
+              </div>
+              <div>
+                <strong>00</strong>
+                <span data-i18n="projects.metric3">Insights</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="block competition-block" id="competition" aria-labelledby="competition-title">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="competition.eyebrow">Competition Extra</p>
+          <h2 id="competition-title" data-i18n="competition.title">Competitions & Extras</h2>
+          <p data-i18n="competition.description">
+            A flexible block for competitions, awards, extracurricular leadership, case challenges, hackathons, and certificates.
+          </p>
+        </div>
+
+        <div class="competition-list">
+          <article>
+            <span class="competition-rank" data-i18n="competition.item1Rank">Award / Result</span>
+            <div>
+              <h3 data-i18n="competition.item1Title">Competition or activity name</h3>
+              <p data-i18n="competition.item1Body">Add role, theme, deliverables, ranking, teammates, and evidence links.</p>
+            </div>
+          </article>
+          <article>
+            <span class="competition-rank" data-i18n="competition.item2Rank">Certificate</span>
+            <div>
+              <h3 data-i18n="competition.item2Title">Extracurricular or certification title</h3>
+              <p data-i18n="competition.item2Body">Use this row for additional profile depth beyond internships and projects.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p data-i18n="footer.note">Built as a bilingual personal website framework. Replace placeholders with real content over time.</p>
+      <a href="#intro" data-i18n="footer.backTop">Back to top</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
